@@ -80,7 +80,7 @@ This program reads three names and scores, prints a table that lines up, and wri
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** https://drive.google.com/file/d/1Cc7wAe81fsYf4V0ht3M69-P-VengCz0u/view?usp=sharing
 
 ## Submission
 
